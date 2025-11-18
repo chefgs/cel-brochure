@@ -1,10 +1,34 @@
 # CloudEngine Labs Brochure
 
-Professional, business-focused digital brochure for CloudEngine Labs. Built with HTML/CSS, print-optimized for PDF export, and ready for both web and presentation use.
+Professional, business-focused digital brochure for CloudEngine Labs. **Now available in two versions:**
+
+## 🎯 Two Versions Available
+
+| Version | Type | Best For | Setup |
+|---------|------|----------|-------|
+| **HTML/CSS** | Static | PDF export, printing, simplicity | Just open `index.html` |
+| **React/Next.js** | Interactive | Interactive exploration, mindmap nav, animations | `npm install && npm run dev` |
+
+### Quick Start
+
+**HTML Version:**
+```bash
+open index.html          # Open in browser
+# Cmd+P → Save as PDF
+```
+
+**React Version:**
+```bash
+npm install
+npm run dev
+# Open http://localhost:3000
+```
+
+See [REACT_SETUP.md](./REACT_SETUP.md) for detailed React/Next.js instructions.
 
 ## Overview
 
-This brochure tells the story of CloudEngine Labs' process-first DevSecOps and AI accelerators through an 8-page structure:
+Both versions tell the story of CloudEngine Labs' process-first DevSecOps and AI accelerators through an 8-page structure:
 
 1. **Cover** — Process-first SDLC automation hook with "Friday deployments" angle
 2. **Problem** — Signals and pain points your processes are facing
